@@ -29,10 +29,8 @@ Astaricon is a dark web carding site. ---last time checked the website was outda
 
 <http://dw3ihrcs7ord7x6nxbsmjydttkauoc4i367gzzpr3csksuimf5hbjlid.onion/>
 
-### Video
 
-
-[![DrakBay video](https://img.youtube.com/vi/ijqbLubVIbg/maxresdefault.jpg)](https://youtu.be/ijqbLubVIbg)
+[Watch the DrakBay video on YouTube](https://youtu.be/ijqbLubVIbg)
 
 
 ### Preview
