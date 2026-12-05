@@ -16,7 +16,6 @@ DrakBay is a dark web marketplace.
 
 [Watch the DrakBay video on YouTube](https://youtu.be/E-fZDIcy6Xs)
 
-[![DrakBay video](https://img.youtube.com/vi/E-fZDIcy6Xs/maxresdefault.jpg)](https://youtu.be/E-fZDIcy6Xs)
 
 ### Preview
 
@@ -32,7 +31,6 @@ Astaricon is a dark web carding site. ---last time checked the website was outda
 
 ### Video
 
-[Watch the DrakBay video on YouTube](https://youtu.be/ijqbLubVIbg)
 
 [![DrakBay video](https://img.youtube.com/vi/ijqbLubVIbg/maxresdefault.jpg)](https://youtu.be/ijqbLubVIbg)
 
